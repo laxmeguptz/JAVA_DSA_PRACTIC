@@ -34,8 +34,8 @@ public class pattern_9_BY_adding_7AND8 {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		pattern_9_BY_adding_7AND8 obj=new pattern_9_BY_adding_7AND8();
-		obj.pattern7(5);
-		obj.pattern8(5);
+		obj.pattern7(2);
+		obj.pattern8(2);
 	}
 
 }
